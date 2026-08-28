@@ -1,0 +1,703 @@
+
+@media only screen and (min-width: 480px)
+{
+.mobile-pricing{
+    display: none;
+}
+
+.mobile-text{
+    display: none;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px; 
+    padding: 20px;
+}
+
+
+ a {
+   all: unset;
+}
+
+
+.home, 
+.premium, 
+.study, 
+.account {
+    display: flex;
+    align-items: center;
+    gap: 8px; 
+    padding: 8px 20px;
+    border-radius: 50px; 
+    background-image: linear-gradient(black,black);
+    color: white;
+}
+
+
+.home {
+    background-color: #43b0e6;
+}
+
+
+.nav-icon {
+    width: 45px;
+}
+
+
+.nav-text {
+    font-size: 25px;
+}
+
+
+.content{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 100px;
+}
+
+.content>div{
+    background-image: linear-gradient(black,black);
+    color: whitesmoke;
+    font-size: 35px;
+    border-radius:3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    width: 270px;
+    position: relative;
+    transition-property: transform;
+    transition-duration: 0.3s;
+    transition-timing-function: linear;
+}
+
+.c-icon{
+    width: 180px;
+    position: absolute;
+    top: -95px;
+    transition-property: transform;
+    transition-duration: 0.3s;
+    transition-timing-function: linear;
+}
+
+
+.c-icon:hover{
+    transform: rotate(25deg);
+}
+
+.content>div:hover{
+    transform: scale(1.1);
+}
+
+
+.cb{
+    background-color: white;
+    color: black;
+    font-size: 20px;
+    padding: 20px;
+    border-radius: 20px;
+    position: absolute;
+
+}
+
+
+
+
+
+.premium_container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.tickmark-icon{
+    width: 25px;
+    height: auto;
+}
+
+.premium_container>div{
+    background-image: linear-gradient(black,black);
+    color: whitesmoke;
+    font-size: 30px;
+    border-radius: 30px;
+    padding: 25px;
+    width: 270px;
+    height: 360px;
+    padding-left: 50px;
+    padding-top: 45px;
+}
+
+.premium_container>span{
+    background-image: linear-gradient(black,black);
+    color: whitesmoke;
+    font-size: 30px;
+    border-radius: 30px;
+    padding: 25px;
+    width: 270px;
+    height: 360px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center; 
+}
+
+.header1{
+    display: flex;
+    justify-content: center;
+    padding-bottom:3;
+    font-size: 35px;
+}
+
+.button_sfc{
+    font-size: 25px;
+    color: black;
+    background-image: linear-gradient(rgb(255, 253, 253),rgb(255, 252, 252));
+    padding: 10px;
+    border-radius: 20px;
+    margin-top: 20px;
+    margin-left: 70px;
+}
+
+.button_sfc2{
+    font-size: 25px;
+    color: black;
+    background-image: linear-gradient(rgb(255, 253, 253),rgb(255, 252, 252));
+    padding: 10px;
+    border-radius: 20px;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+
+.button_sfc3{
+    font-size: 25px;
+    color: black;
+    background-image: linear-gradient(rgb(255, 253, 253),rgb(255, 252, 252));
+    padding: 10px;
+    border-radius: 20px;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.select_class_container{
+  
+    margin-top: 30px;
+}
+
+.header_class{
+    display: flex;
+    justify-content: center;
+    font-size: 35px;
+    margin-top: 35px;
+}
+
+.select_class_icon{
+   width: 35px;
+   margin-left: 5px;
+}
+
+.cns>div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    width: 150px;
+    height: 150px;
+    background-image: linear-gradient(black,black);
+    font-size: 50px;
+    color: whitesmoke;
+    border-radius: 25px;
+     transition-property: transform;
+    transition-duration: 0.4s;
+    transition-timing-function: linear;
+}
+
+.cns>a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    width: 150px;
+    height: 150px;
+    background-image: linear-gradient(black,black);
+    font-size: 50px;
+    color: whitesmoke;
+    border-radius: 25px;
+     transition-property: transform;
+    transition-duration: 0.4s;
+    transition-timing-function: linear;
+}
+
+.cns>div:hover,.cns>a:hover{
+    transform: scale(1.1);
+}
+
+.cns{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+
+.header_subject{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    margin: 30px;
+}
+
+.hst1{
+    margin-left: 200px;
+}
+
+
+
+.ssc{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-size: 45px;
+    color: white;
+    margin-top: 120px;
+}
+
+.ssc>div{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(black,black);
+    width: 200px;
+    height: 200px;
+    border-radius: 25px;
+    transition-property: transform;
+    transition-duration: 0.2s;
+    transition-timing-function: linear;
+}
+
+.ssc>a{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(black,black);
+    width: 200px;
+    height: 200px;
+    border-radius: 25px;
+    transition-property: transform;
+    transition-duration: 0.2s;
+    transition-timing-function: linear;
+}
+
+.ssc>div:hover{
+    transform: scale(1.1);
+}
+
+.ssc>a:hover{
+    transform: scale(1.1);
+}
+
+.ss-icon{
+    width: 150px;
+    position: absolute;
+    margin-top: -240px;
+    transition-property: transform;
+    transition-duration: 0.4s;
+    transition-timing-function: linear;
+}
+
+.ss-icon-maths{
+    width: 150px;
+    position: absolute;
+    margin-top: -160px;
+    margin-left: -110px;
+    transition-property: transform;
+    transition-duration: 0.4s;
+    transition-timing-function: linear;
+}
+
+
+.ss-icon:hover{
+    transform: rotate(15deg);
+}
+
+.ss-icon-maths:hover{
+    transform: rotate(15deg);
+}
+
+.scc{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    margin-top: 70px;
+}
+
+.scc>div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    color: whitesmoke;
+    background-image: linear-gradient(black,black);
+    border-radius: 50px;
+    width: 310px;
+    height: 80px;
+    transition-property: transform;
+    transition-duration: 0.4s;
+    transition-timing-function: linear;
+}
+
+.scc>div:hover{
+    transform: scale(1.1);
+}
+
+.chapter-icon{
+    width: 200px;
+    margin-left: -100px;
+    transition-property: transform;
+    transition-duration: 0.4s;
+    transition-timing-function: linear;
+}
+
+.chapter-icon:hover{
+    transform: rotate(15deg);
+}
+
+
+.account_container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.account_container>div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    color: whitesmoke;
+    background-image: linear-gradient(black,black);
+    border-radius: 30px;
+    width: 420px;
+    height: 90px;
+    margin-top: 30px;
+    transition-property: transform;
+    transition-duration: 0.3s;
+    transition-timing-function: linear;
+}
+
+.account_container>div:hover{
+    transform: scale(1.1);
+}
+
+.a-icon{
+    width: 45px;
+    margin-right: 7px;
+}
+
+}
+/* Targets strictly smaller/older smartphones (up to 480px) */
+@media only screen and (max-width: 480px) {
+ 
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     position: fixed;
+    gap: 30px;
+    bottom: 0;
+    z-index: 1000;
+}
+
+ a {
+   all: unset;
+}
+
+
+.home, 
+.premium, 
+.study, 
+.account {
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+
+}
+
+
+
+.nav-icon {
+    width: 65px;
+}
+
+
+.nav-text {
+    font-size: 25px;
+}
+
+
+.content{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 100px;
+    flex-wrap: wrap;
+    flex-shrink: 0;
+}
+
+.content>div{
+    background-image: linear-gradient(black,black);
+    color: whitesmoke;
+    font-size: 35px;
+    border-radius:30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    width: 160px;
+    position: relative;
+    transition-property: transform;
+    transition-duration: 0.3s;
+    transition-timing-function: linear;
+    margin-bottom: 40px;
+    
+}
+
+.c-icon{
+    width: 130px;
+    position: absolute;
+    top: -70px;
+    transition-property: transform;
+    transition-duration: 0.3s;
+    transition-timing-function: linear;
+}
+
+
+.c-icon:hover{
+    transform: rotate(25deg);
+}
+
+.content>div:hover{
+    transform: scale(1.1);
+}
+
+
+.nav-text{
+    display: none;
+}
+
+.mobile-text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 45px;
+    font-weight: bold;
+    padding-top: 30px;
+}
+
+.premium_container{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 40px;
+    margin-top: 20px;
+    overflow-x: auto;
+    flex-shrink: 0;
+}
+
+.tickmark-icon{
+    width: 25px;
+    height: auto;
+}
+
+.premium_container>div{
+    background-image: linear-gradient(black,black);
+    color: whitesmoke;
+    font-size: 30px;
+    border-radius: 30px;
+    padding: 25px;
+    width: 270px;
+    height: 360px;
+    padding-left: 50px;
+    padding-top: 45px;
+}
+
+.premium_container>span{
+    background-image: linear-gradient(black,black);
+    color: whitesmoke;
+    font-size: 30px;
+    border-radius: 30px;
+    padding: 25px;
+    width: 270px;
+    height: 360px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center; 
+}
+
+.header1{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 30px;
+    font-size: 35px;
+}
+
+.button_sfc{
+    font-size: 25px;
+    color: black;
+    background-image: linear-gradient(rgb(255, 253, 253),rgb(255, 252, 252));
+    padding: 10px;
+    border-radius: 20px;
+    margin-top: 20px;
+    margin-left: 70px;
+}
+
+.button_sfc2{
+    font-size: 25px;
+    color: black;
+    background-image: linear-gradient(rgb(255, 253, 253),rgb(255, 252, 252));
+    padding: 10px;
+    border-radius: 20px;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+
+.button_sfc3{
+    font-size: 25px;
+    color: black;
+    background-image: linear-gradient(rgb(255, 253, 253),rgb(255, 252, 252));
+    padding: 10px;
+    border-radius: 20px;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.sfc{
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    width: 300px;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.mobile-pricing{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 45px;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+
+.account_container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 100px;
+}
+
+.account_container>div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    color: whitesmoke;
+    background-image: linear-gradient(black,black);
+    border-radius: 30px;
+    width: 350px;
+    height: 90px;
+    margin-top: 30px;
+    transition-property: transform;
+    transition-duration: 0.3s;
+    transition-timing-function: linear;
+}
+
+.account_container>div:hover{
+    transform: scale(1.1);
+}
+
+.a-icon{
+    width: 45px;
+    margin-right: 7px;
+}
+
+
+.select_class_container{
+  
+    margin-top: 30px;
+}
+
+.header_class{
+    display: flex;
+    justify-content: center;
+    font-size: 35px;
+    margin-top: 35px;
+}
+
+.select_class_icon{
+   width: 35px;
+   margin-left: 5px;
+}
+
+.cns>div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    width: 150px;
+    height: 150px;
+    background-image: linear-gradient(black,black);
+    font-size: 50px;
+    color: whitesmoke;
+    border-radius: 25px;
+     transition-property: transform;
+    transition-duration: 0.4s;
+    transition-timing-function: linear;
+}
+
+.cns>a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    width: 150px;
+    height: 150px;
+    background-image: linear-gradient(black,black);
+    font-size: 50px;
+    color: whitesmoke;
+    border-radius: 25px;
+     transition-property: transform;
+    transition-duration: 0.4s;
+    transition-timing-function: linear;
+}
+
+.cns>div:hover,.cns>a:hover{
+    transform: scale(1.1);
+}
+
+.cns{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+
+}
